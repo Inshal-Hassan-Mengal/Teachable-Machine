@@ -1,0 +1,16 @@
+    *{
+        background-color: rgb(178, 43, 43);
+    }
+    #header{
+        font-style: italic;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        text-align: center;
+        justify-content: center;
+    }
+    .btn{
+        text-align: center;
+        justify-content: center;
+        size: 100px;
+        font-size: x-large;
+        margin-top: 20px;
+    }
